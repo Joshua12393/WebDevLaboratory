@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>WA</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <main>
+            <div class="ims-container">
+                <span class="ims">Inventory Management System</span><br><br>
+                <form class="submit">
+                    <input type="text" placeholder="Product Name" required>
+                    <input type="number" placeholder="Price" required>
+                    <input type="number" placeholder="Stock Quantity" required>
+                    <button id="add-product" type="submit">Add Product</button>
+                </form>
+                
+                <br>
+
+                <div class="product-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th id="thead-id">ID</th>
+                                <th id="thead-item-name">Item Name</th>
+                                <th id="thead-price">Price</th>
+                                <th id="thead-stock">Stock</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body"></tbody>
+                    </table>
+                </div>
+                
+            </div>
+        </main>
+
+    </body>
+    <script src="script.js"></script>
+</html>
